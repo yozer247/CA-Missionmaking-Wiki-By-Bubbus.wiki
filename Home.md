@@ -5,7 +5,7 @@ Here's a rough guide from my own thoughts and processes that can then be iterate
 
 Stage one: [Mission Meta](https://github.com/yozer247/CA-Missionmaking-Wiki-By-Bubbus/wiki/Mission-Meta)
 
-Stage two: Core Setup
+Stage two: [Core Setup](https://github.com/yozer247/CA-Missionmaking-Wiki-By-Bubbus/wiki/Core-Setup)
 
 Stage three: Polish with nice things
 
